@@ -8,10 +8,10 @@ From November 13 to 16, 2026, six teams of Clemson undergraduate and graduate st
 
 | Date | Activity | Local time (Eastern) | Location |
 | --- | --- | --- | --- |
-| Friday, November 13 | Health–finance analytics bootcamp | 10:00 AM–5:00 PM | Hendrix Student Center, McKissick Theatre (1st floor) |
-| Saturday, November 14 | Team data analysis | 9:00 AM–5:00 PM | Clemson Outdoor Lab, 415 Charlie White Trail, Pendleton, SC 29670 |
-| Sunday, November 15 | Team data analysis and presentation preparation | 1:00–5:00 PM | Hendrix Student Center, Suite 316 (3rd floor) |
-| Monday, November 16 | Final team presentations and awards | 11:00 AM–2:30 PM | Hendrix Student Center, Room 121 (1st floor) |
+| Friday, November 13 | Health–finance analytics bootcamp | 10:00AM–5:00PM | Hendrix Student Center, McKissick Theatre (1st floor) |
+| Saturday, November 14 | Team data analysis | 9:00AM–5:00PM | Clemson Outdoor Lab, 415 Charlie White Trail, Pendleton, SC 29670 |
+| Sunday, November 15 | Team data analysis and presentation preparation | 1:00PM–5:00PM | Hendrix Student Center, Suite 316 (3rd floor) |
+| Monday, November 16 | Final team presentations and awards | 11:00AM–2:30PM | Hendrix Student Center, Room 121 (1st floor) |
 
 Saturday’s session took place at the Clemson Outdoor Lab because of the home football game.
 
